@@ -97,7 +97,7 @@ function App() {
             Auto Reachable
           </h1>
           <p className="text-xs font-semibold tracking-[0.25em] text-blue-600 uppercase mt-1.5 opacity-90">
-            • Lead Pipeline Automation •
+            • Lead Pipeline Automation Of MK•
           </p>
         </div>
 
